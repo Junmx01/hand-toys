@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hand Toys · 手势小玩具</title>
+<style>
+  :root { --bg: #0b0e1a; --ink: #eef0f7; --dim: #9aa0b8; --gold: #ffd166; --cyan: #4cc9f0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 50% -10%, #1c2350, var(--bg) 60%); color: var(--ink);
+    font: 16px/1.6 system-ui, "Microsoft YaHei", sans-serif; display: grid; place-items: center; padding: 32px 18px; }
+  main { width: min(860px, 100%); }
+  h1 { font-size: clamp(30px, 5vw, 46px); line-height: 1.1; margin: 0 0 8px; }
+  .sub { color: var(--dim); margin: 0 0 32px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+  a.card { display: block; text-decoration: none; color: inherit; padding: 26px; border-radius: 16px; background: rgba(255,255,255,.05);
+    border: 1px solid rgba(255,255,255,.1); transition: transform .15s, border-color .15s; }
+  a.card:hover { transform: translateY(-3px); border-color: var(--gold); }
+  .big { font-size: 46px; line-height: 1; }
+  h2 { margin: 14px 0 6px; font-size: 21px; }
+  .card p { margin: 0; color: var(--dim); font-size: 15px; }
+  .note { margin-top: 28px; color: var(--dim); font-size: 14px; }
+  .note a { color: var(--cyan); }
+</style>
+</head>
+<body>
+<main>
+  <h1>手势小玩具</h1>
+  <p class="sub">用电脑摄像头和手势玩的网页。视频只在你自己的浏览器里处理，不上传。</p>
+  <div class="grid">
+    <a class="card" href="xmas.html"><div class="big">🎄</div><h2>用手画圣诞树</h2>
+      <p>☝️ 空中画轮廓，✊ 长成发光的树，🤏 挂彩球，👏 点灯放音乐，✌️ 存贺卡。</p></a>
+    <a class="card" href="remote.html"><div class="big">🖐️</div><h2>知乎手势遥控</h2>
+      <p>不碰键鼠刷知乎：光标、捏合点击、握拳拖动、👍 赞同、🖕 反对、🤘 收藏、👏 撒花。需要先装 Tampermonkey 脚本。</p></a>
+  </div>
+  <p class="note">遥控需要的脚本：<a href="hand-remote.user.js">点这里安装 hand-remote.user.js</a>（Tampermonkey 会自动识别，以后也会自动更新）。基于开源项目 <a href="https://github.com/abouchedidxcode/open-source-hands">open-source-hands</a>（MIT）。</p>
+</main>
+</body>
+</html>
